@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+backend/.env
+
+# Node
+node_modules/
+frontend/dist/
+frontend/coverage/
+
+# Runtime data
+storage/*.db
+storage/*.db-shm
+storage/*.db-wal
+storage/outbox/
+exports/*
+!exports/.gitkeep
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
